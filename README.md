@@ -43,13 +43,6 @@ This is a **custom educational encryption algorithm**, not a production-grade re
 - Interactive user input
 - Clear plaintext, ciphertext, and decrypted output
 
-## Project Structure
-```text
-RotationalXOR/
-├── RotationalXOR.java
-└── README.md
-```
-
 ## How It Works
 ### Encryption
 1. Read plaintext from the user
@@ -70,36 +63,6 @@ RotationalXOR/
 - Spaces are removed automatically
 - The binary key must be exactly:
 
-```text
-plaintext length × 5 bits
-```
-
-Example:
-- Plaintext: `RAHAF`
-- Required key length: `25 bits`
-
-## Compile and Run
-### Compile
-```bash
-javac RotationalXOR.java
-```
-
-### Run
-```bash
-java RotationalXOR
-```
-
-## Example
-```text
-=== RotationalXOR Encryption Algorithm ===
-Enter plaintext (letters only): RAHAF
-Enter a binary key of length 25:
-1010101010101010101010101
-
-Plaintext:  RAHAF
-Ciphertext: 1111110110000101111000111
-Decrypted:  RAHAF
-```
 
 ## Educational Value
 This project demonstrates:
@@ -107,10 +70,5 @@ This project demonstrates:
 - Rotational transformation
 - Symmetric XOR logic
 - Reversible encryption/decryption design
-- Basic cryptographic thinking in Java
+- cryptographic thinking in Java
 
-## Suggested GitHub Description
-**A custom Java encryption algorithm that combines binary rotation and XOR operations to demonstrate a new educational approach to security and ciphertext generation.**
-
-## Author
-Rahaf Alhawiti
